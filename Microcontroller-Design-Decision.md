@@ -7,6 +7,7 @@ Pros and Cons of Raspberry Pi
 - Offers a Vast amount of peripheral support
 - Combine digital and sensor inputs
 - Portable
+
 ---Cons---
 - Over heating
 - A powerful processor causes the pi to heat up 
