@@ -1,4 +1,4 @@
-Welcome to the ECET430Project: Micro Controller Design Decision wiki!
+Micro Controller Design Decision wiki!
 Pros and Cons of Raspberry Pi
 
 ---Pros---
