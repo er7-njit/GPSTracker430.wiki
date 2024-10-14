@@ -1,3 +1,5 @@
+# --Status as of 10-13--
+
 # Logbook 
 
 ## Device choices
@@ -15,3 +17,6 @@ The Pi Zero will run a lite version of Pi-OS, which is a specialized Linux distr
 ## Configuring the Pi
 
 The R800C has a detailed documentation located [here](https://www.waveshare.com/wiki/R800C_GSM/GPRS_HAT#Hardware_Connection_2)
+
+Jumpers will need to be soldered to the Pi to add the GPS on.
+
