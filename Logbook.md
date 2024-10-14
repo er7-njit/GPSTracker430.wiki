@@ -23,3 +23,5 @@ The R800C has a detailed documentation located [here](https://www.waveshare.com/
 
 Jumpers will need to be soldered to the Pi to add the GPS on.
 
+Method of pulling location from Pi and adding it to software is yet to be determined.
+
