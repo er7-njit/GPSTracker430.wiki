@@ -13,6 +13,10 @@
 
 **Adafruit GPS Device** or the **SAM-M8Q** for our GPS device
 
+## Software Choices
+
+At this moment our software of choice seems to be [Nextcloud PhoneTrack](https://apps.nextcloud.com/apps/phonetrack) which is an addon app for nextcloud, which is an open source self-hosted Google Drive replacement. Benefits of this software are that it is easy to deploy, and is open source which means this section of the project doesn't immediately die if their project dies.
+
 Battery choices pending
 
 The Pi Zero will run a lite version of Pi-OS, which is a specialized Linux distro based on Debian
