@@ -13,11 +13,12 @@
 
 **Adafruit GPS Device** or the **SAM-M8Q** for our GPS device
 
+Battery choices pending, but ultimately we will probably use a LiPo battery given our desire for a decent amount of recharge cycles.
+
 ## Software Choices
 
 At this moment our software of choice seems to be [Nextcloud PhoneTrack](https://apps.nextcloud.com/apps/phonetrack) which is an addon app for nextcloud, which is an open source self-hosted Google Drive replacement. Benefits of this software are that it is easy to deploy, and is open source which means this section of the project doesn't immediately die if their project dies.
 
-Battery choices pending
 
 The Pi Zero will run a lite version of Pi-OS, which is a specialized Linux distro based on Debian
 
@@ -27,5 +28,5 @@ The R800C has a detailed documentation located [here](https://www.waveshare.com/
 
 Jumpers will need to be soldered to the Pi to add the GPS on.
 
-Method of pulling location from Pi and adding it to software is yet to be determined.
+Method of pulling location from Pi and adding it to software is yet to be determined, although it will most likely end up being a python script.
 
