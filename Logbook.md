@@ -65,5 +65,26 @@ Battery Capacity is more application specific, as some applications will not use
 
 https://forums.raspberrypi.com/viewtopic.php?t=224355
 
+# **Updates as of 11-4**
+
+At this point, configuration of network has used a combination of these microcontrollers and network interfaces:
+
+**Microcontrollers**
+
+* The Raspberry Pi 4
+(Both running Pi OS)
+* The Raspberry Pi Zero WH
+
+and
+
+**Network Interfaces**
+
+*Waveshare R800C as a hat
+
+*Waveshare R800C in a USB enclosure
+
+*Waveshare 7670E as a hat with usb interface
+
+The farthest we have gotten with successful configuration of any hat is with the 7670E connected to the headers and USB ports of the Pi 4, with it recognizing the interface but not connecting the the internet. The solution seems to be to configure the APN settings, however there aren't many guides including the AT commands for it, and the Pi's GUI network interface doesn't allow for configuration of the device, so more research has to be done. 
 
 
