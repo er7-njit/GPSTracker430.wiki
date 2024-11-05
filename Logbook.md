@@ -40,5 +40,9 @@ Method of pulling location from Pi and adding it to software is yet to be determ
 
 TBD
 
+## Links to forum posts that helped
+
+https://forums.raspberrypi.com/viewtopic.php?t=224355
+
 
 
