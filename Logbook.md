@@ -87,4 +87,8 @@ and
 
 The farthest we have gotten with successful configuration of any hat is with the 7670E connected to the headers and USB ports of the Pi 4, with it recognizing the interface but not connecting the the internet. The solution seems to be to configure the APN settings, however there aren't many guides including the AT commands for it, and the Pi's GUI network interface doesn't allow for configuration of the device, so more research has to be done. 
 
+# **Updates as of 11-13*
+
+We were unable to configure both the R800C and 7670E. The Pi recognizes the 7670E as a usable network interface but configuring it via QMI and AT commands appear unsuccessful. This difficulty has led us to choosing a different WWAN interface with increased documented compatibility with both Linux and the Pi. The one we picked is the Sierra Gobi, as I've used it in the past on Linux. Unfortunately, this means that we will have to run both of our interfaces over USB. 
+
 
