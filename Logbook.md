@@ -91,4 +91,20 @@ The farthest we have gotten with successful configuration of any hat is with the
 
 We were unable to configure both the R800C and 7670E. The Pi does not recognize the R800C either as a hat or in a USB enclosure. The Pi recognizes the 7670E in USB mode as a usable network interface but configuring it via QMI and AT commands appear unsuccessful. Additionally, trying different distros and graphically configuring it proved unsuccessful as well. This difficulty has led us to choosing a different WWAN interface with increased documented compatibility with both Linux and the Pi. The one we picked is the Sierra Gobi, as I've used it in the past on Linux. Unfortunately, this means that we will have to run both of our interfaces over USB. 
 
+## - Summary of Troubleshooting Steps - 
+
+* Running R800C as a Hat 
+    * Neither PiOS or Ubuntu recognizes the device, regardless of kernel configuration. 
+* Running R800C as a USB device
+    * Same result
+* Running 7670E as a Hat
+    * Same result
+* Running 7670E
+   * Detected in both OSes
+   * Moved on to configuring device
+   * Unable to configure device through AT Commands in PiOS or Ubuntu, and unable to configure with QMI or Ubuntu's GUI configurator for Mobile Broadband
+
+Awaiting different WWAN modules for more testing.
+
+
 
