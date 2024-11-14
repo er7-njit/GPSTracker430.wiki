@@ -106,7 +106,9 @@ We were unable to configure both the R800C and 7670E. The Pi does not recognize 
 
 Awaiting different WWAN modules for more testing.
 
-  
+
+***
+
 **Logbook Entry: 11/13/24**   
 **Project: Raspberry Pi GPS Setup**
 
