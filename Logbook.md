@@ -106,5 +106,63 @@ We were unable to configure both the R800C and 7670E. The Pi does not recognize 
 
 Awaiting different WWAN modules for more testing.
 
+  
+**Logbook Entry: 11/13/24**   
+**Project: Raspberry Pi GPS Setup**
+
+**Materials and Hardware Used:**  
+\- Raspberry Pi Zero W   
+\- 8GB (or higher) SD Card  
+\- Micro USB B to USB A cable  
+\- Laptop for SSH connection  
+\- Adafruit Ultimate GPS USB Module
+
+ **Step 1: Configuring Raspberry Pi Zero W**
+
+Before setting up the GPS module, I needed to configure the Raspberry Pi Zero W to enable communication with the GPS module.
+
+**Software Setup:**  
+
+ Used Pi Imager to install Raspberry Pi OS firmware on the SD card and enable SSH for remote access.  
+    
+  \- Inserted the SD card into the Pi and booted up.  
+  \- Configured SSH access by enabling the SSH feature via the Raspberry Pi Imager interface.    
+  \- Connected to the Pi using SSH from my laptop.
+
+**Step 2: Setting Up Adafruit Ultimate GPS Module**    
+The GPS module used was the Adafruit Ultimate GPS. It is compatible with Raspberry Pi and comes with a library that allows access to location data such as latitude, longitude, altitude, and more.
+
+**Connection Methods:**  
+
+There are two ways to connect the GPS module to the Raspberry Pi:
+
+1\. Built-in UART Method (GPIO pins)    
+2\. USB Direct Connection (via USB cable)
+
+**Built-in UART Method:**  
+
+  I initially attempted to connect the GPS module using the GPIO pins (UART method). However, when I ran the script on the command line, I did not receive any data.
+
+**USB Direct Connection:**  
+
+ After troubleshooting, I switched to the USB method, connecting the GPS module directly to the Raspberry Pi via USB. This method worked successfully, and the GPS module began receiving data via the antenna and transmitting it to the Raspberry Pi.
+
+**Step 3: Troubleshooting**  
+
+**Issue with UART method:** I couldn't get data from the GPS module when using the GPIO pins. This could have been due to incorrect pin connections or misconfiguration in the script.
+
+**Solution:** Switching to the USB connection method solved the issue, and the GPS data was correctly received.
+
+**Resources:**
+
+Adafruit Ultimate GPS Learning Guide: Provided step-by-step instructions on connecting the GPS module to the Raspberry Pi.  
+
+Instructables Guide: \[The Ultimate Headless RPi Zero Setup for Beginners\](https://www.instructables.com/The-Ultimate-Headless-RPi-Zero-Setup-for-Beginners/)
+
+**Conclusion:**  
+After switching to the USB connection, the GPS module started functioning correctly, and I was able to receive location data. The next steps will involve integrating this data into a tracking system or using it for further experiments.
+
+
+
 
 
