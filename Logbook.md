@@ -151,9 +151,15 @@ There are two ways to connect the GPS module to the Raspberry Pi:
 
 **Step 3: Troubleshooting**  
 
-**Issue with UART method:** I couldn't get data from the GPS module when using the GPIO pins. This could have been due to incorrect pin connections or misconfiguration in the script.
+**Issue 1 with UART method:** I couldn't get data from the GPS module when using the GPIO pins. This could have been due to incorrect pin connections or misconfiguration in the script.
 
 **Solution:** Switching to the USB connection method solved the issue, and the GPS data was correctly received.
+
+**Issue 2 Verifying GPS Data Coordinates:**
+
+When testing the Adafruit's GPS module indoors, the GPS can not receive any data due to a weakness leaver of the GPS built-in antenna. 
+Solution: 
+
 
 **Resources:**
 
