@@ -159,17 +159,25 @@ There are two ways to connect the GPS module to the Raspberry Pi:
 
 When testing the Adafruit's GPS module indoors, the GPS can not receive any data due to a weakness leaver of the GPS built-in antenna. 
 
+
 **Solution:** The Adafruit GPS Antenna and GPS SMA to uFL adapter
+![image setup](https://github.com/user-attachments/assets/20f96fc1-2d62-4a36-b3c3-dc32f19a80c2)
+
 
 **Issue 3 Verifying GPS Data Coordinates:**
 
 After setting up the antenna and adapter for the Adruit's GPS module, we received GPS data from indoors. When verifying the Altitude and Latitude on Google Earth website, the coordinates showed as New York. However, the coordinates are not correct because I tested the GPS in New Jersey. 
+MAPS from GPS Indoors
 
 
+MAPS for Outdoor
+<img width="953" alt="mapswithoutattena_and_ourdoors" src="https://github.com/user-attachments/assets/e8e86ce5-7224-4429-af89-95c9a412cf88" />
 
+
+Map from Indoors
 <img width="722" alt="maps of tracking indoors" src="https://github.com/user-attachments/assets/39440c40-7e1a-4b34-8408-c17b76a1d15b" />
 
-Solution: I put the GPS Module outside, which produced the correct coordinates that showed on the Google Earth that I'm in Paterson, New Jersery.
+Solution: I put the GPS Module outside, which produced the correct coordinates, which showed on Google Earth that I'm in Paterson, New Jersey.
 
 
 
