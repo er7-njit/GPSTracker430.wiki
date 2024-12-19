@@ -182,6 +182,67 @@ Instructables Guide: \[The Ultimate Headless RPi Zero Setup for Beginners\](http
 **Conclusion:**  
 After switching to the USB connection, the GPS module started functioning correctly, and I was able to receive location data. The next steps will involve integrating this data into a tracking system or using it for further experiments.
 
+***
+# Final Update
+
+### Hardware Update
+
+Following the decision to deviate from the Waveshare 7670E, another WWAN interface was chosen. The Sierra Wireless EM7455 was the module chosen, for its native linux compatibility and familiarity. 
+
+![image](https://github.com/user-attachments/assets/5f06f265-de31-42c7-bdc1-3ef160a4c890)
+
+To connect it to the Pi, a miniPCIe to USB adapter was used.
+
+![image](https://github.com/user-attachments/assets/e24dc3ce-4224-4e82-9837-7ace024ea0bc)
+
+However, the Sierra uses M.2, so an M.2 to miniPCIe adapter was needed.
+
+![image](https://github.com/user-attachments/assets/fb9101a1-d00c-4f23-b66d-580365f0b0bb)
+
+For an antenna, the miniPCIe to usb Adapter came with dual antennas, which were connected to the Sierra. Ultimately, the final product looked like this:
+
+![image](https://github.com/user-attachments/assets/bcf09a1c-a7f5-4e61-9fdd-3ae62e69e740)
+
+Although some testing was done with a different miniPCIe to USB adapter
+
+![image](https://github.com/user-attachments/assets/5dfd26dd-5340-472d-bc55-f15fcb3247a2)
+
+Finally, two SIM Cards were used, my T-Mobile SIM as a "known good" and the 1nce Sim Card as the desired card. 
+
+### Software testing
+
+Several different software configurations were used,
+
+* The Pi Zero W
+* The Pi 4
+* My main machine running Fedora Linux
+
+All three devices were able to detect the interface in ip link
+![image](https://github.com/user-attachments/assets/fbc0a163-a1ea-4ac1-8a16-1a8951e50c4e)
+
+Both the Pi 4 and my desktop allowed for a GUI configuration of APN settings, which gave me hope.
+
+![image](https://github.com/user-attachments/assets/4a44777b-0c3f-4b78-a6d2-e73c5933ac1e)
+
+i tried configuring the APN settings for both of my testing SIM cards with the respective card in the interface, however, each time the interface was unable to communicate with the internet.
+
+![image](https://github.com/user-attachments/assets/628d6151-75ba-4719-8cb1-d6cea666bbeb)
+
+:(
+![image](https://github.com/user-attachments/assets/b5b0cdab-f7da-4218-abb0-41ddbb54d6d8)
+
+(Testing was also in varied locations, with varying antenna configurations)
+
+
+I concluded that the all the hardware was working correctly, and the issue was in software configuration. I did try to configure it in windows, which wouldn't even let me try and configure it, and any drivers were MIA. I attempted to configure the module with QMI, but I was unable to get a successful ping out of the interface.
+
+**As I was writing this up, I got it to work**
+
+![image](https://github.com/user-attachments/assets/f6fc513d-af0d-499d-8817-51c28bb23269)
+
+When taking the screenshots for the logbook, it configured itself :). 
+
+now that i know everything works, im going to try to configure the pi 4 via cli with nmcli as per lenovo's guide for their thinkpads which have the same interface. That article is [here](https://support.lenovo.com/us/en/solutions/ht513050-apn-instructions-for-thinkedge-se30-wwan-module-and-ubuntu-linux-os)
 
 
 
