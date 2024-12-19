@@ -244,6 +244,8 @@ When taking the screenshots for the logbook, it configured itself :).
 
 now that i know everything works, im going to try to configure the pi 4 via cli with nmcli as per lenovo's guide for their thinkpads which have the same interface. That article is [here](https://support.lenovo.com/us/en/solutions/ht513050-apn-instructions-for-thinkedge-se30-wwan-module-and-ubuntu-linux-os)
 
+[this](https://unix.stackexchange.com/questions/113975/configure-gsm-connection-using-nmcli) stackexchange post was helpful too and the module was successfully configured on a pi 4.
+
 
 
 
