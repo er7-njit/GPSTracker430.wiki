@@ -255,5 +255,5 @@ now that i know everything works, im going to try to configure the pi 4 via cli 
 [this](https://unix.stackexchange.com/questions/113975/configure-gsm-connection-using-nmcli) stackexchange post was helpful too and the module was successfully configured on a pi 4.
 
 
-
+The project will hold here, with our GPS able to locate itself and transmit this information via email, and do that over cellular network.
 
